@@ -1,0 +1,5 @@
+"""Release identity. Authenticity requires a separately trusted signing key."""
+PRODUCT = "ROOT ZONE"
+DEVELOPER = "@Root_Zone_Official"
+VERSION = "2.0.0"
+COPYRIGHT = "Copyright 2026 ROOT ZONE. Developed by @Root_Zone_Official."
