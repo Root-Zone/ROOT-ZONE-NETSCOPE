@@ -137,6 +137,7 @@ Unauthorized scanning or testing may violate applicable laws, service agreements
 
 Telegram Channel:  
 https://t.me/root_zone_official
+https://t.me/ANONYMOUS_VIP7 
 
 Official Username: **@root_zone_official**
 
